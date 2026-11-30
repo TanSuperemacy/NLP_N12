@@ -1,0 +1,13 @@
+# Bảo mật dữ liệu cô giáo cung cấp (tuyệt đối không đẩy lên GitHub)
+data/*.xlsx
+data/*.xls
+data/teencode.xlsx
+data/Xuat6.xlsx
+*Xuat6*
+*teencode*
+
+# Python & Notebook cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.tmp
